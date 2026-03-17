@@ -1,0 +1,15 @@
+.navbar {
+    display: flex;
+    justify-content: space-between; /* логотип влево, ссылки вправо */
+    align-items: center; /* по вертикали по центру */
+    padding: 15px 30px;
+    background: #333;
+}
+.links {
+    display: flex;
+    gap: 20px; /* расстояние между ссылками */
+}
+.links a {
+    color: white;
+    text-decoration: none; /* убрать подчёркивание */
+}

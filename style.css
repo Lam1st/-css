@@ -1,0 +1,27 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.card{
+ border: 2px solid black;
+
+     border-radius: 15px;
+   
+    background-color: aquamarine;
+    box-shadow: 2px 2px 1px rgba(0,0,0,0.3);
+    padding: 30px;
+     text-align: center;
+    width: 300px;
+}
+.avatar {
+    font-size: 60px;
+}
+.card button {
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background: white;
+}
